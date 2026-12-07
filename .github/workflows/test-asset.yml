@@ -15,7 +15,7 @@ permissions: {}
 
 jobs:
   call-asset-test-workflow:
-    uses: terascope/workflows/.github/workflows/asset-test.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/asset-test.yml@ba8af89260e3c56dbfc6b3201b8c3debfd3a8ad9
     with:
       teraslice-cli-version: ${{ (startsWith(github.ref, 'refs/heads/release/kafka-assets-v') || startsWith(github.base_ref, 'release/kafka-assets-v')) && 'prerelease' || 'latest' }}
     permissions:
