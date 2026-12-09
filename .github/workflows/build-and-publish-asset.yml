@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   call-asset-build:
     if: github.event.pull_request.merged == true
-    uses: terascope/workflows/.github/workflows/asset-build-and-publish.yml@ba8af89260e3c56dbfc6b3201b8c3debfd3a8ad9
+    uses: terascope/workflows/.github/workflows/asset-build-and-publish.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     with:
       teraslice-cli-version: ${{ startsWith(github.base_ref, 'release/kafka-assets-v') && 'prerelease' || 'latest' }}
     permissions:
