@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   call-refresh-docker-cache-workflow:
-    uses: terascope/workflows/.github/workflows/refresh-docker-cache.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/refresh-docker-cache.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     permissions:
       actions: write
       contents: read

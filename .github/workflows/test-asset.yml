@@ -15,9 +15,10 @@ permissions: {}
 
 jobs:
   call-asset-test-workflow:
-    uses: terascope/workflows/.github/workflows/asset-test.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/asset-test.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     with:
       teraslice-cli-version: ${{ (startsWith(github.ref, 'refs/heads/release/kafka-assets-v') || startsWith(github.base_ref, 'release/kafka-assets-v')) && 'prerelease' || 'latest' }}
+      teraslice-image-artifacts: '{"26": "https://github.com/terascope/teraslice/actions/runs/48117030040/artifacts/16194017668"}'
     permissions:
       actions: read
       contents: read
