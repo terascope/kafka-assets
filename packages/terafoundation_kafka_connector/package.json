@@ -26,9 +26,9 @@
         "@confluentinc/kafka-javascript": "~1.11.1"
     },
     "devDependencies": {
-        "@terascope/core-utils": "~2.26.2",
-        "@terascope/job-components": "~2.28.2",
-        "@terascope/scripts": "~2.34.2"
+        "@terascope/core-utils": "~2.28.0",
+        "@terascope/job-components": "~2.30.0",
+        "@terascope/scripts": "~2.36.0"
     },
     "engines": {
         "node": ">=22.0.0",
