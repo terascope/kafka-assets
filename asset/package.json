@@ -1,7 +1,7 @@
 {
     "name": "kafka-assets",
     "displayName": "Asset",
-    "version": "6.12.0",
+    "version": "6.13.0",
     "private": true,
     "description": "Teraslice asset for kafka operations",
     "license": "MIT",
@@ -22,7 +22,7 @@
         "@terascope/types": "~2.25.0"
     },
     "engines": {
-        "node": ">=22.0.0",
+        "node": ">=24.24.0",
         "pnpm": ">=12.4.1"
     },
     "srcMain": "src/index.ts",
