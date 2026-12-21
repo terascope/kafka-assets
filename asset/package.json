@@ -17,8 +17,8 @@
         "test": "pnpm -C ../ test"
     },
     "dependencies": {
-        "@terascope/core-utils": "~2.28.0",
-        "@terascope/job-components": "~2.30.0",
+        "@terascope/core-utils": "~2.28.1",
+        "@terascope/job-components": "~2.30.1",
         "@terascope/types": "~2.25.0"
     },
     "engines": {
